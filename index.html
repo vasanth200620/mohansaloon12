@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MOHAN SALOON</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.82)),
+url("fondo para barbero.jpeg");
+height: 60cm;
+background-size:cover;
+background-position:right;
+
+color:white;
+
+}
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:25px 8%;
+background:rgba(0,0,0,.35);
+backdrop-filter:blur(8px);
+
+position:fixed;
+width:100%;
+top:0;
+z-index:999;
+
+}
+
+.logo{
+
+font-size:34px;
+font-weight:bold;
+letter-spacing:3px;
+color:#f6c453;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+margin-left:35px;
+transition:.4s;
+font-weight:500;
+
+}
+
+nav a:hover{
+
+color:#f6c453;
+
+}
+
+.hero{
+
+height:100vh;
+display:flex;
+align-items:center;
+padding:0 8%;
+
+}
+
+.hero-content{
+
+width:600px;
+
+}
+
+.hero h1{
+
+font-size:70px;
+line-height:1.1;
+margin-bottom:20px;
+
+}
+
+.hero h1 span{
+
+color:#f6c453;
+
+}
+
+.hero p{
+
+font-size:18px;
+line-height:30px;
+color:#ddd;
+margin-bottom:35px;
+
+}
+
+.btn{
+
+display:inline-block;
+padding:15px 35px;
+background:#f6c453;
+color:black;
+font-weight:bold;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+
+}
+
+.btn:hover{
+
+background:white;
+transform:translateY(-4px);
+
+}
+
+section{
+
+padding:90px 8%;
+
+}
+
+.title{
+
+font-size:42px;
+text-align:center;
+margin-bottom:60px;
+color:#f6c453;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.15);
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card img{
+
+width:70px;
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+color:#f6c453;
+
+}
+
+.price-table{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+
+}
+
+.price-box{
+
+background:rgba(255,255,255,.08);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+
+}
+
+.price-box h2{
+
+text-align:center;
+color:#f6c453;
+margin-bottom:20px;
+
+}
+
+.price{
+
+display:flex;
+justify-content:space-between;
+padding:15px 0;
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+.contact{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:35px;
+
+}
+
+.contact-box{
+
+background:rgba(255,255,255,.08);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+
+}
+
+.contact-box h3{
+
+color:#f6c453;
+margin-bottom:15px;
+
+}
+
+footer{
+
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,.55);
+
+}
+
+.small-image{
+
+position:absolute;
+left:50px;
+bottom:50px;
+width:220px;
+border-radius:20px;
+overflow:hidden;
+border:3px solid #f6c453;
+box-shadow:0 10px 30px rgba(0,0,0,.6);
+
+}
+
+.small-image img{
+
+width:100%;
+display:block;
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+header{
+
+flex-direction:column;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+nav a{
+
+margin:10px;
+
+}
+
+.small-image{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">SINCE 1962</div>
+
+<nav>
+
+
+<a href="#services">Services</a>
+<a href="#price">Price</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1> Mohan <span> Saloon </span></h1>
+
+<p><h2>
+CEO V.LAKSHMANAN </h2>
+</p>
+<P>
+Professional Haircut, Beard Styling, Facial,
+Detan, Hair colouring and Grooming Services with
+Premium Quality.
+</P>
+
+
+<a href="#price" class="btn">View Price</a>
+
+</div>
+
+<div class="small-image">
+
+
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h1 class="title">Our Services</h1>
+
+<div class="cards">
+
+<div class="card">
+
+
+
+<h3>Hair Cut</h3>
+
+<p>Professional Stylish Hair Cut with Latest Trends.</p>
+
+</div>
+
+<div class="card">
+
+
+
+<h3>Shaving</h3>
+
+<p>Smooth Beard Shaving & Styling.</p>
+
+</div>
+
+<div class="card">
+
+
+
+<h3>Facial</h3>
+
+<p>Glow Facial for Healthy and Fresh Skin.</p>
+
+</div>
+
+<div class="card">
+
+
+
+<h3>Detan</h3>
+
+<p>Instant Skin Brightening Detan Treatment.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="price">
+
+<h1 class="title">Price List</h1>
+
+<div class="price-table">
+
+<div class="price-box">
+
+<h2>Service Charges</h2>
+
+<div class="price">
+<span>Hair Cut</span>
+<span>₹150</span>
+</div>
+
+<div class="price">
+<span>Kids Hair Cut</span>
+<span>₹100</span>
+</div>
+
+<div class="price">
+<span>Shaving</span>
+<span>₹50</span>
+</div>
+
+<div class="price">
+<span>Beard Styling</span>
+<span>₹100</span>
+</div>
+
+<div class="price">
+<span>Hair Colouring</span>
+<span>₹100</span>
+</div>
+
+<div class="price">
+<span>Golden Facial</span>
+<span>₹500</span>
+</div>
+
+
+
+<div class="price">
+<span>Facial</span>
+<span>₹500</span>
+</div>
+
+<div class="price">
+<span>Detan</span>
+<span>₹500</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h1 class="title">Contact Us</h1>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<h3>Shop Timing</h3>
+
+<p>Monday - Sunday</p>
+
+<p>7:00 AM - 9:30 PM</p>
+
+</div>
+
+<div class="contact-box">
+
+<h3>Phone</h3>
+
+<p>+91 9944860381</p>
+
+<p>Whatsapp Available</p>
+
+</div>
+
+<div class="contact-box">
+
+<h3>Address</h3>
+
+
+
+<p>Thanjavur to pattukottai main road </p>
+
+<p>Melaulur-614 904</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+DEVELOPED BY L.VASANTH
+
+</footer>
+
+</body>
+</html>
